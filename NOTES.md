@@ -1,6 +1,8 @@
-## IQ Test 1.0.7
+## IQ Test 1.0.8
 
 The first release on torusapps.com.
+
+- Fixed in 1.0.8: the app no longer closes straight after opening on Android 11.
 
 A private, offline reasoning and IQ-style practice test for Android, with timed assessments, adaptive practice and local results. It reports how you did on its questions; it is not a clinically validated or population-normed IQ score.
 
