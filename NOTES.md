@@ -1,14 +1,9 @@
-## IQ Test 1.0.8
+## IQ Test 1.0.10
 
-The first release on torusapps.com.
-
-- Fixed in 1.0.8: the app no longer closes straight after opening on Android 11.
-
-A private, offline reasoning and IQ-style practice test for Android, with timed assessments, adaptive practice and local results. It reports how you did on its questions; it is not a clinically validated or population-normed IQ score.
-
-- Timed assessments across several reasoning areas, with balanced forms
-- Adaptive practice that carries on from your level
-- Results and history kept on your phone, with exports you choose to make
-- No internet permission, no adverts, no tracking, no account
+- An IQ estimate is only given for a timed test taken in one continuous sitting; raw scores are always shown
+- Leaving the app or the test mid-way is now recorded
+- Questions you have seen before are flagged, with a warning before you start if an estimate may not be possible
+- Fairer scoring for questions of the same difficulty, with the scoring model shown on results, CSV and PDF
+- Backups now keep which questions and daily challenges you have seen
 
 Download IQTest.apk below, or from https://torusapps.com/iqtest/
