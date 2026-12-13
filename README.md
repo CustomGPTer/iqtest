@@ -12,10 +12,36 @@
 
 IQ Test gives you Quick, Standard, Extended and Nonverbal reasoning tests across ten areas, a daily challenge and practice at five levels, with results and trends kept on the phone. It is practice, not an official IQ score. No internet permission and no permissions at all.
 
-- Timed assessments across several reasoning areas, with balanced forms
-- Adaptive practice that carries on from your level
-- Results and history kept on your phone, with exports you choose to make
-- No internet permission, no adverts, no tracking, no account
+### Ten areas of reasoning
+
+- **Visual matrices:** Find the missing tile in a pattern.
+- **Verbal reasoning:** Word relationships, opposites and analogies.
+- **Numerical reasoning:** Number patterns and sequences.
+- **Spatial reasoning:** Shapes, rotations and patterns in space.
+- **Logical deduction:** Rules, conditions and what must follow.
+- **Abstract sequences:** Find the rule that links a series.
+- **Working memory and speed:** Short memory tasks and timed processing-speed tasks.
+
+### Tests and practice
+
+- **Four tests:** Quick (20 questions, 10 minutes), Standard (40, 25 minutes), Extended (60, 45 minutes) and Nonverbal (24, 20 minutes).
+- **Daily challenge:** A new set of 10 questions every day, with a streak.
+- **Five difficulty levels:** Practice with instant explanations at the level you choose.
+- **Profiles:** Separate results for each person using the phone.
+
+### Fair and fresh
+
+- **Timed assessments:** Balanced forms with the same mix of levels in every area.
+- **Adaptive practice:** Practice carries on from your level and avoids questions you have seen.
+- **Fresh questions:** Questions are generated on the phone, so each test is different.
+- **Fair timing:** A test interrupted part way is recorded honestly rather than granting extra time.
+
+### Results and history
+
+- **Per-area results:** Accuracy and a plain description for each area.
+- **Trends:** Compare like-for-like tests over time.
+- **Exports:** Save results as PDF or CSV, or a full backup, wherever you choose.
+- **Restore:** Bring a backup back on a new phone, checked before anything changes.
 
 ## Download the IQ Test APK
 
