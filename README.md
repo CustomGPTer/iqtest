@@ -10,7 +10,7 @@
 
 ## About IQ Test
 
-IQ Test gives you Quick, Standard, Extended and Nonverbal reasoning tests across ten areas, a daily challenge and practice at five levels, with results and trends kept on the phone. It is practice, not an official IQ score. No internet permission and no permissions at all.
+IQ Test gives you Quick, Standard, Extended, Nonverbal and Untimed reasoning tests across ten areas, a daily challenge and practice at five levels, with results and trends kept on the phone. It is practice, not an official IQ score. No internet permission and no permissions at all.
 
 ### Ten areas of reasoning
 
@@ -24,9 +24,11 @@ IQ Test gives you Quick, Standard, Extended and Nonverbal reasoning tests across
 
 ### Tests and practice
 
-- **Four tests:** Quick (20 questions, 10 minutes), Standard (40, 25 minutes), Extended (60, 45 minutes) and Nonverbal (24, 20 minutes).
+- **Five tests:** Quick (20 questions, 10 minutes), Standard (40, 25 minutes), Extended (60, 45 minutes), Nonverbal (24, 20 minutes) and Untimed (40, with no clock).
 - **Daily challenge:** A new set of 10 questions every day, with a streak.
 - **Five difficulty levels:** Practice with instant explanations at the level you choose.
+- **Build your own practice:** 1 to 60 questions by area and difficulty, only ones you haven't seen, or only ones you got wrong.
+- **Saved questions:** Save a question and it comes back after 1, 7 and 30 days until you've got it.
 - **Profiles:** Separate results for each person using the phone.
 
 ### Fair and fresh
